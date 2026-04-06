@@ -1,0 +1,8 @@
+{
+  "name": "Ria-Bearo\u0027s_002",
+  "description": "Ria-Bearo\u0027s_002_Farsi",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
